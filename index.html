@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!--
+  Durrani Family Medicine - Website Concept
+  Design & development (c) 2026 Logos Tech Systems LLC. All rights reserved.
+  This design, layout, and source code are the proprietary work of Logos Tech Systems.
+  Unauthorized copying, reproduction, modification, redistribution, or reuse, in whole
+  or in part, is strictly prohibited without the express written permission of
+  Logos Tech Systems. Prepared as a demonstration concept for review purposes only.
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<title>Durrani Family Medicine — Family Care for Every Age, in Kenosha, WI</title>
+<meta name="description" content="Durrani Family Medicine in Kenosha, WI. Family medicine for all ages with Dr. Durrani — physicals, in-house labs, minor procedures, and chronic care. Care offered in English, Spanish, Urdu, Persian, and Pashto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pine:#143d39;
+    --pine-700:#1d5450;
+    --pine-900:#0f2d2a;
+    --sage:#6b9b94;
+    --sage-tint:#e8f0ed;
+    --cream:#f9f7f2;
+    --paper:#ffffff;
+    --honey:#c5873c;
+    --honey-soft:#f4e4cd;
+    --ink:#1c2a27;
+    --ink-soft:#4d5b57;
+    --line:#e4e0d7;
+    --ok:#3f8a5a;
+    --shadow-sm:0 1px 2px rgba(15,45,42,.06), 0 2px 8px rgba(15,45,42,.05);
+    --shadow-md:0 8px 24px rgba(15,45,42,.10);
+    --shadow-lg:0 24px 60px rgba(15,45,42,.16);
+    --r:14px;
+    --r-lg:22px;
+    --maxw:1160px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:"Mulish", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:"Newsreader", Georgia, "Times New Roman", serif; font-weight:500; line-height:1.12; letter-spacing:-.01em; margin:0;}
+  a{color:inherit;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex; align-items:center; gap:.55rem;
+    font-family:"Mulish",sans-serif; font-weight:700; font-size:1rem;
+    padding:.85rem 1.5rem; border-radius:999px; border:2px solid transparent;
+    cursor:pointer; text-decoration:none; transition:transform .15s ease, background .2s ease, box-shadow .2s ease, color .2s ease;
+    white-space:nowrap;
+  }
+  .btn-primary{background:var(--honey); color:#3b2710; box-shadow:var(--shadow-sm);}
+  .btn-primary:hover{background:#d4974b; transform:translateY(-1px); box-shadow:var(--shadow-md);}
+  .btn-pine{background:var(--pine); color:#fff;}
+  .btn-pine:hover{background:var(--pine-700); transform:translateY(-1px);}
+  .btn-ghost{background:transparent; color:var(--pine); border-color:rgba(20,61,57,.28);}
+  .btn-ghost:hover{border-color:var(--pine); background:rgba(20,61,57,.05);}
+  .btn-ghost-light{background:transparent; color:#fff; border-color:rgba(255,255,255,.5);}
+  .btn-ghost-light:hover{background:rgba(255,255,255,.12); border-color:#fff;}
+  .btn svg{width:18px; height:18px;}
+
+  /* ---------- Top utility bar ---------- */
+  .topbar{background:var(--pine-900); color:#dfeae7; font-size:.92rem;}
+  .topbar .wrap{display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:46px; padding-top:.4rem; padding-bottom:.4rem; flex-wrap:wrap;}
+  .topbar a{color:#fff; text-decoration:none; font-weight:600;}
+  .topbar .tb-left{display:flex; align-items:center; gap:1.4rem; flex-wrap:wrap;}
+  .tb-item{display:inline-flex; align-items:center; gap:.45rem; color:#c8d8d4;}
+  .tb-item svg{width:15px; height:15px; opacity:.85;}
+  .status-dot{width:9px; height:9px; border-radius:50%; display:inline-block;}
+  .status-open .status-dot{background:#67d18c; box-shadow:0 0 0 3px rgba(103,209,140,.25);}
+  .status-closed .status-dot{background:#e0a14f; box-shadow:0 0 0 3px rgba(224,161,79,.22);}
+
+  /* ---------- Header / nav ---------- */
+  header.site{position:sticky; top:0; z-index:50; background:rgba(249,247,242,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--line);}
+  .nav{display:flex; align-items:center; justify-content:space-between; gap:1.5rem; min-height:78px;}
+  .brand{display:flex; align-items:center; gap:.85rem; text-decoration:none; color:var(--ink);}
+  .brand-mark{width:46px; height:46px; flex:none;}
+  .brand-text{display:flex; flex-direction:column; line-height:1.05;}
+  .brand-name{font-family:"Newsreader",serif; font-size:1.34rem; font-weight:600; color:var(--pine);}
+  .brand-sub{font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--honey); font-weight:700;}
+  .nav-links{display:flex; align-items:center; gap:2rem; list-style:none; margin:0; padding:0;}
+  .nav-links a{text-decoration:none; color:var(--ink); font-weight:600; font-size:1rem; position:relative; padding:.25rem 0;}
+  .nav-links a::after{content:""; position:absolute; left:0; right:0; bottom:-2px; height:2px; background:var(--honey); transform:scaleX(0); transform-origin:left; transition:transform .2s ease;}
+  .nav-links a:hover::after{transform:scaleX(1);}
+  .nav-cta{display:flex; align-items:center; gap:.8rem;}
+  .nav-toggle{display:none; background:none; border:1.5px solid var(--line); border-radius:10px; padding:.5rem; cursor:pointer; color:var(--pine);}
+  .nav-toggle svg{width:22px; height:22px; display:block;}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative; overflow:hidden;}
+  .hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:56px; align-items:center; padding:74px 0 84px;}
+  .eyebrow{display:inline-flex; align-items:center; gap:.6rem; font-weight:700; font-size:.95rem; color:var(--pine); background:var(--sage-tint); padding:.5rem 1rem; border-radius:999px; margin-bottom:1.4rem;}
+  .eyebrow .greet{min-width:6.5em; font-family:"Newsreader",serif; font-style:italic; font-size:1.05rem; color:var(--pine); transition:opacity .5s ease;}
+  .hero h1{font-size:clamp(2.5rem, 5vw, 3.9rem); letter-spacing:-.02em;}
+  .hero h1 em{font-style:italic; color:var(--honey);}
+  .hero-lead{font-size:1.22rem; color:var(--ink-soft); margin:1.4rem 0 .4rem; max-width:34ch;}
+  .hero-vision{font-family:"Newsreader",serif; font-style:italic; font-size:1.18rem; color:var(--pine); border-left:3px solid var(--honey); padding-left:1rem; margin:1.6rem 0 2rem; max-width:40ch;}
+  .hero-actions{display:flex; gap:1rem; flex-wrap:wrap; align-items:center;}
+  .hero-langline{margin-top:2rem; font-size:.95rem; color:var(--ink-soft);}
+  .hero-langline strong{color:var(--ink); font-weight:700;}
+  .hero-langline .sep{color:var(--honey); margin:0 .35rem;}
+
+  .hero-card{position:relative;}
+  .photo-frame{position:relative; border-radius:var(--r-lg); overflow:hidden; background:linear-gradient(160deg, var(--pine) 0%, var(--pine-700) 100%); box-shadow:var(--shadow-lg); aspect-ratio:4/4.4;}
+  .photo-frame img{width:100%; height:100%; object-fit:cover;}
+  .photo-fallback{position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1rem; color:rgba(255,255,255,.92); text-align:center; padding:2rem;}
+  .photo-fallback svg{width:64px; height:64px; opacity:.85;}
+  .photo-fallback span{font-family:"Newsreader",serif; font-size:1.3rem;}
+  .float-card{position:absolute; left:-26px; bottom:34px; background:var(--paper); border-radius:16px; padding:1rem 1.25rem; box-shadow:var(--shadow-md); display:flex; align-items:center; gap:.9rem; max-width:255px;}
+  .float-card .fc-icon{width:44px; height:44px; border-radius:12px; background:var(--sage-tint); color:var(--pine); display:flex; align-items:center; justify-content:center; flex:none;}
+  .float-card .fc-icon svg{width:24px; height:24px;}
+  .float-card .fc-num{font-family:"Newsreader",serif; font-size:1.5rem; color:var(--pine); line-height:1;}
+  .float-card .fc-label{font-size:.82rem; color:var(--ink-soft); line-height:1.3;}
+
+  /* ---------- Trust strip ---------- */
+  .trust{background:var(--pine); color:#eaf2f0;}
+  .trust .wrap{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:rgba(255,255,255,.12);}
+  .trust-item{background:var(--pine); padding:30px 22px; text-align:center;}
+  .trust-num{font-family:"Newsreader",serif; font-size:2.2rem; color:#fff; line-height:1;}
+  .trust-num .plus{color:var(--honey);}
+  .trust-label{font-size:.95rem; color:#b9cdc9; margin-top:.4rem;}
+
+  /* ---------- Section scaffolding ---------- */
+  .section{padding:84px 0;}
+  .section-tag{display:inline-block; font-weight:700; font-size:.82rem; letter-spacing:.16em; text-transform:uppercase; color:var(--honey); margin-bottom:.9rem;}
+  .section-title{font-size:clamp(2rem,3.6vw,2.7rem);}
+  .section-intro{font-size:1.15rem; color:var(--ink-soft); max-width:60ch; margin-top:1rem;}
+  .center{text-align:center;}
+  .center .section-intro{margin-left:auto; margin-right:auto;}
+
+  /* ---------- About ---------- */
+  .about-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:60px; align-items:start;}
+  .about-photo{border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-md); background:var(--sage-tint); position:sticky; top:110px;}
+  .about-photo .pf-inner{aspect-ratio:1/1; background:linear-gradient(160deg,var(--sage) 0%, var(--pine) 100%); display:flex; align-items:center; justify-content:center; color:#fff; flex-direction:column; gap:.8rem;}
+  .about-photo .pf-inner svg{width:58px; height:58px; opacity:.9;}
+  .about-photo img{width:100%; height:100%; object-fit:cover; aspect-ratio:1/1;}
+  .cred-list{list-style:none; margin:1.6rem 0 0; padding:0; display:grid; gap:1.05rem;}
+  .cred-list li{display:flex; gap:.9rem; align-items:flex-start;}
+  .cred-list .ck{width:26px; height:26px; border-radius:50%; background:var(--sage-tint); color:var(--pine); display:flex; align-items:center; justify-content:center; flex:none; margin-top:2px;}
+  .cred-list .ck svg{width:15px; height:15px;}
+  .cred-list strong{color:var(--ink);}
+  .about h2 em{font-style:italic; color:var(--honey);}
+
+  /* ---------- Languages signature band ---------- */
+  .langs{background:var(--sage-tint);}
+  .langs-inner{display:grid; grid-template-columns:1fr 1.2fr; gap:50px; align-items:center; padding:64px 0;}
+  .langs h2{font-size:clamp(1.9rem,3.4vw,2.5rem);}
+  .langs h2 em{font-style:italic; color:var(--honey);}
+  .langs p{color:var(--ink-soft); font-size:1.12rem; margin-top:1rem; max-width:42ch;}
+  .lang-cards{display:grid; grid-template-columns:repeat(2,1fr); gap:14px;}
+  .lang-card{background:var(--paper); border-radius:14px; padding:1.1rem 1.25rem; box-shadow:var(--shadow-sm); display:flex; flex-direction:column; gap:.2rem;}
+  .lang-card .lc-native{font-family:"Newsreader",serif; font-size:1.5rem; color:var(--pine); line-height:1.1;}
+  .lang-card .lc-name{font-size:.86rem; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-soft); font-weight:700;}
+  .lang-card.full{grid-column:1 / -1; background:var(--pine);}
+  .lang-card.full .lc-native{color:#fff;}
+  .lang-card.full .lc-name{color:#bcd2ce;}
+
+  /* ---------- Services ---------- */
+  .svc-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:48px;}
+  .svc-card{background:var(--paper); border:1px solid var(--line); border-radius:var(--r); padding:30px 28px; transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;}
+  .svc-card:hover{transform:translateY(-4px); box-shadow:var(--shadow-md); border-color:transparent;}
+  .svc-icon{width:52px; height:52px; border-radius:14px; background:var(--sage-tint); color:var(--pine); display:flex; align-items:center; justify-content:center; margin-bottom:1.1rem;}
+  .svc-icon svg{width:27px; height:27px;}
+  .svc-card h3{font-size:1.32rem; color:var(--pine); margin-bottom:.9rem;}
+  .svc-card ul{list-style:none; margin:0; padding:0; display:grid; gap:.55rem;}
+  .svc-card li{position:relative; padding-left:1.3rem; color:var(--ink-soft); font-size:.98rem;}
+  .svc-card li::before{content:""; position:absolute; left:0; top:.62em; width:6px; height:6px; border-radius:50%; background:var(--honey);}
+
+  /* ---------- CTA band ---------- */
+  .actions-band{background:linear-gradient(155deg, var(--pine) 0%, var(--pine-900) 100%); color:#fff;}
+  .actions-grid{display:grid; grid-template-columns:1fr 1fr; gap:28px; padding:72px 0;}
+  .action-card{background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.14); border-radius:var(--r-lg); padding:40px 36px; display:flex; flex-direction:column; gap:1rem;}
+  .action-card .ac-icon{width:60px; height:60px; border-radius:16px; background:var(--honey); color:#3b2710; display:flex; align-items:center; justify-content:center;}
+  .action-card .ac-icon svg{width:30px; height:30px;}
+  .action-card h3{font-size:1.7rem; color:#fff;}
+  .action-card p{color:#bcd2ce; margin:0;}
+  .action-card .btn{align-self:flex-start; margin-top:.4rem;}
+
+  /* ---------- Contact ---------- */
+  .contact-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:50px; align-items:start;}
+  .info-card{background:var(--paper); border:1px solid var(--line); border-radius:var(--r-lg); padding:36px; box-shadow:var(--shadow-sm);}
+  .info-row{display:flex; gap:1rem; align-items:flex-start; padding:1.05rem 0; border-bottom:1px solid var(--line);}
+  .info-row:last-child{border-bottom:none; padding-bottom:0;}
+  .info-row:first-child{padding-top:0;}
+  .info-ic{width:46px; height:46px; border-radius:12px; background:var(--sage-tint); color:var(--pine); display:flex; align-items:center; justify-content:center; flex:none;}
+  .info-ic svg{width:23px; height:23px;}
+  .info-row .lab{font-size:.82rem; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft); font-weight:700;}
+  .info-row .val{font-size:1.12rem; color:var(--ink); font-weight:600;}
+  .info-row .val a{text-decoration:none; color:var(--pine);}
+  .info-row .val a:hover{text-decoration:underline;}
+
+  .hours-card{background:var(--pine); color:#eaf2f0; border-radius:var(--r-lg); padding:36px; box-shadow:var(--shadow-md);}
+  .hours-card h3{color:#fff; font-size:1.5rem; margin-bottom:1.3rem; display:flex; align-items:center; gap:.6rem;}
+  .hours-card h3 svg{width:24px; height:24px; color:var(--honey);}
+  .hours-list{list-style:none; margin:0; padding:0;}
+  .hours-list li{display:flex; justify-content:space-between; align-items:baseline; gap:1rem; padding:.7rem 0; border-bottom:1px solid rgba(255,255,255,.12); font-size:1rem;}
+  .hours-list li:last-child{border-bottom:none;}
+  .hours-list .day{color:#cfe0dc; font-weight:600;}
+  .hours-list .time{color:#fff; font-weight:600; text-align:right;}
+  .hours-list .note{display:block; font-size:.8rem; color:var(--honey); font-weight:600;}
+  .hours-list li.today{background:rgba(197,135,60,.16); margin:0 -16px; padding-left:16px; padding-right:16px; border-radius:8px; border-bottom-color:transparent;}
+  .hours-list li.today .day::after{content:"Today"; font-size:.7rem; background:var(--honey); color:#3b2710; padding:.1rem .45rem; border-radius:6px; margin-left:.5rem; font-weight:800; letter-spacing:.04em; vertical-align:middle;}
+
+  /* ---------- Footer ---------- */
+  footer.site{background:var(--pine-900); color:#aec3bf; padding:60px 0 28px;}
+  .foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:40px; padding-bottom:40px; border-bottom:1px solid rgba(255,255,255,.1);}
+  .foot-brand .brand-name{color:#fff;}
+  .foot-brand p{margin-top:1rem; max-width:32ch; color:#9fb6b1;}
+  .foot-col h4{font-size:.82rem; letter-spacing:.14em; text-transform:uppercase; color:var(--honey); margin:0 0 1.1rem; font-weight:700; font-family:"Mulish",sans-serif;}
+  .foot-col ul{list-style:none; margin:0; padding:0; display:grid; gap:.7rem;}
+  .foot-col a{color:#bcd0cc; text-decoration:none;}
+  .foot-col a:hover{color:#fff;}
+  .foot-bottom{padding-top:24px; display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; font-size:.88rem; color:#8aa39e;}
+  .foot-bottom a{color:#bcd0cc; text-decoration:none;}
+
+  /* ---------- Modal ---------- */
+  .modal-backdrop{position:fixed; inset:0; background:rgba(15,45,42,.55); backdrop-filter:blur(3px); display:none; align-items:center; justify-content:center; z-index:100; padding:20px;}
+  .modal-backdrop.open{display:flex;}
+  .modal{background:var(--cream); border-radius:var(--r-lg); max-width:560px; width:100%; max-height:92vh; overflow-y:auto; box-shadow:var(--shadow-lg); animation:pop .22s ease;}
+  @keyframes pop{from{opacity:0; transform:translateY(14px) scale(.98);} to{opacity:1; transform:none;}}
+  .modal-head{background:var(--pine); color:#fff; padding:26px 30px; border-radius:var(--r-lg) var(--r-lg) 0 0; position:relative;}
+  .modal-head h3{font-size:1.6rem; color:#fff;}
+  .modal-head p{margin:.4rem 0 0; color:#bcd2ce; font-size:.98rem;}
+  .modal-close{position:absolute; top:20px; right:20px; background:rgba(255,255,255,.14); border:none; color:#fff; width:38px; height:38px; border-radius:50%; cursor:pointer; font-size:1.2rem; display:flex; align-items:center; justify-content:center; transition:background .2s;}
+  .modal-close:hover{background:rgba(255,255,255,.28);}
+  .modal-body{padding:30px;}
+  .demo-pill{display:inline-flex; align-items:center; gap:.4rem; background:var(--honey-soft); color:#7a531c; font-weight:700; font-size:.78rem; padding:.35rem .8rem; border-radius:999px; margin-bottom:1.3rem; letter-spacing:.02em;}
+  .demo-pill svg{width:14px; height:14px;}
+  .field{margin-bottom:1.1rem;}
+  .field label{display:block; font-weight:700; font-size:.92rem; margin-bottom:.45rem; color:var(--ink);}
+  .field input, .field select{width:100%; padding:.8rem 1rem; border:1.5px solid var(--line); border-radius:11px; font-family:inherit; font-size:1rem; background:var(--paper); color:var(--ink); transition:border-color .2s, box-shadow .2s;}
+  .field input:focus, .field select:focus{outline:none; border-color:var(--pine); box-shadow:0 0 0 3px rgba(20,61,57,.12);}
+  .field-row{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  .modal .btn{width:100%; justify-content:center; margin-top:.6rem;}
+  .confirm{text-align:center; padding:14px 0;}
+  .confirm .cm-ic{width:74px; height:74px; border-radius:50%; background:rgba(63,138,90,.14); color:var(--ok); display:flex; align-items:center; justify-content:center; margin:0 auto 1.3rem;}
+  .confirm .cm-ic svg{width:40px; height:40px;}
+  .confirm h4{font-family:"Newsreader",serif; font-size:1.7rem; color:var(--pine); margin:0 0 .7rem;}
+  .confirm p{color:var(--ink-soft); margin:0 0 .4rem;}
+  .card-illus{background:linear-gradient(135deg,var(--pine) 0%, var(--pine-700) 100%); border-radius:14px; padding:20px; color:#fff; margin-bottom:1.2rem;}
+  .card-illus .ci-top{display:flex; justify-content:space-between; align-items:center; margin-bottom:1.8rem;}
+  .card-illus .ci-chip{width:38px; height:28px; border-radius:6px; background:linear-gradient(135deg,#e8c87a,#c5873c);}
+  .card-illus .ci-num{font-family:"Newsreader",serif; letter-spacing:.12em; font-size:1.15rem;}
+  .lock-note{display:flex; align-items:center; gap:.5rem; font-size:.86rem; color:var(--ink-soft); margin-top:1rem; justify-content:center;}
+  .lock-note svg{width:15px; height:15px; color:var(--ok);}
+
+  .skip-link{position:absolute; left:-999px; top:0; background:var(--pine); color:#fff; padding:.7rem 1.2rem; z-index:200; border-radius:0 0 8px 0;}
+  .skip-link:focus{left:0;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr; gap:44px;}
+    .hero-card{max-width:440px; margin:0 auto;}
+    .about-grid{grid-template-columns:1fr; gap:40px;}
+    .about-photo{position:static; max-width:360px;}
+    .langs-inner{grid-template-columns:1fr; gap:36px;}
+    .svc-grid{grid-template-columns:repeat(2,1fr);}
+    .actions-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr; gap:30px;}
+    .foot-grid{grid-template-columns:1fr 1fr; gap:32px;}
+    .trust .wrap{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:680px){
+    body{font-size:16px;}
+    .nav-links, .nav-cta .btn{display:none;}
+    .nav-toggle{display:inline-flex;}
+    .nav-links.show{display:flex; position:absolute; top:78px; left:0; right:0; background:var(--cream); flex-direction:column; gap:0; padding:12px 24px 20px; border-bottom:1px solid var(--line); box-shadow:var(--shadow-md);}
+    .nav-links.show li{width:100%; border-bottom:1px solid var(--line);}
+    .nav-links.show a{display:block; padding:.9rem 0;}
+    .nav-links.show a::after{display:none;}
+    .svc-grid{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .topbar .tb-left{gap:1rem;}
+    .topbar .tb-fax{display:none;}
+    .field-row{grid-template-columns:1fr;}
+    .float-card{left:0; right:0; margin:0 auto; max-width:calc(100% - 28px);}
+    .hero-grid{padding:48px 0 60px;}
+    .section{padding:60px 0;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important; transition:none !important; scroll-behavior:auto !important;}
+  }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Top utility bar -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <a class="tb-phone" href="tel:+12626583994">
+        <span class="tb-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        (262) 658-3994
+      </a>
+      <span class="tb-item tb-fax"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Fax: (262) 658-0300</span>
+    </div>
+    <div class="tb-right" id="statusBadge">
+      <span class="tb-item status-open"><span class="status-dot"></span><span id="statusText">Open today</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Durrani Family Medicine home">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <rect width="48" height="48" rx="13" fill="#143d39"/>
+        <path d="M24 11c-3.2 3.2-6 4.2-9.5 4.2v8.3c0 6.5 4.2 10.4 9.5 13.3 5.3-2.9 9.5-6.8 9.5-13.3V15.2C30 15.2 27.2 14.2 24 11Z" fill="none" stroke="#c5873c" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M24 20v8M20 24h8" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">Durrani Family Medicine</span>
+        <span class="brand-sub">Kenosha, Wisconsin</span>
+      </span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About Dr. Durrani</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#languages">Languages</a></li>
+        <li><a href="#contact">Visit Us</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <button class="btn btn-primary" data-open="book">Book Appointment</button>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<a id="top"></a>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow"><span class="greet" id="greet">Welcome.</span> Accepting new patients</span>
+      <h1>Family care for <em>every age</em>, close to home.</h1>
+      <p class="hero-lead">One trusted physician for your whole family — from a child's first physical to managing care through every stage of life.</p>
+      <p class="hero-vision">Our vision: to be the provider of choice for better health in the communities we serve.</p>
+      <div class="hero-actions">
+        <button class="btn btn-pine" data-open="book">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Book an Appointment
+        </button>
+        <button class="btn btn-ghost" data-open="pay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          Make a Payment
+        </button>
+      </div>
+      <p class="hero-langline"><strong>Care offered in your language —</strong> English<span class="sep">·</span>Español<span class="sep">·</span>اردو<span class="sep">·</span>فارسی<span class="sep">·</span>پښتو</p>
+    </div>
+    <div class="hero-card">
+      <div class="photo-frame">
+        <img src="https://durranifamilymedicine.com/site/img/officepic.jpg" alt="Durrani Family Medicine office in Kenosha" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <div class="photo-fallback" style="display:none;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+          <span>Durrani Family Medicine</span>
+        </div>
+      </div>
+      <div class="float-card">
+        <div class="fc-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <div>
+          <div class="fc-num">20+ years</div>
+          <div class="fc-label">caring for Kenosha-area families</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust strip -->
+<section class="trust">
+  <div class="wrap">
+    <div class="trust-item"><div class="trust-num">5</div><div class="trust-label">Languages spoken</div></div>
+    <div class="trust-item"><div class="trust-num">20<span class="plus">+</span></div><div class="trust-label">Years in practice</div></div>
+    <div class="trust-item"><div class="trust-num">All</div><div class="trust-label">Ages welcome</div></div>
+    <div class="trust-item"><div class="trust-num">In-house</div><div class="trust-label">Labs &amp; testing</div></div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-photo">
+      <div class="pf-inner">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        <span style="font-family:'Newsreader',serif; font-size:1.3rem;">Dr. Durrani, MD</span>
+      </div>
+    </div>
+    <div>
+      <span class="section-tag">Meet your physician</span>
+      <h2 class="section-title">A doctor who has spent a career <em>showing up</em> for patients.</h2>
+      <p class="section-intro">Dr. Durrani practices true family medicine — caring for patients of every age — with a depth of experience that spans urgent care, sports medicine, and decades of community service.</p>
+      <ul class="cred-list">
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span>Graduate of the <strong>Medical College of Wisconsin</strong>, with more than 20 years as a registered medical practitioner in Wisconsin and Illinois.</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span>Served as a <strong>Medical Officer on the United Nations Health Commission for Refugees</strong> (1986–1987).</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span>Experienced in family medicine, urgent care, and sports medicine, and a certified <strong>ACLS instructor</strong>.</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span>Medical Director of <strong>Clairidge House Nursing Home</strong> and affiliated with all local hospitals.</span></li>
+        <li><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></span><span>Member of the <strong>American Medical Association</strong> and the State Medical Society.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Languages signature band -->
+<section class="langs" id="languages">
+  <div class="wrap langs-inner">
+    <div>
+      <span class="section-tag">No translator needed</span>
+      <h2>Care in the language you <em>think and feel</em> in.</h2>
+      <p>Good medicine starts with being understood. Dr. Durrani speaks with patients directly in five languages, so families across our community can ask questions, share concerns, and make decisions with confidence.</p>
+    </div>
+    <div class="lang-cards">
+      <div class="lang-card"><span class="lc-native">English</span><span class="lc-name">English</span></div>
+      <div class="lang-card"><span class="lc-native">Español</span><span class="lc-name">Spanish</span></div>
+      <div class="lang-card"><span class="lc-native">اردو</span><span class="lc-name">Urdu</span></div>
+      <div class="lang-card"><span class="lc-native">فارسی</span><span class="lc-name">Persian</span></div>
+      <div class="lang-card full"><span class="lc-native">پښتو</span><span class="lc-name">Pashto — spoken fluently by your physician</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="section" id="services">
+  <div class="wrap center">
+    <span class="section-tag">What we offer</span>
+    <h2 class="section-title">Comprehensive care, under one roof.</h2>
+    <p class="section-intro">From routine checkups to minor procedures and ongoing health management — most of what your family needs, handled in our Kenosha office.</p>
+  </div>
+  <div class="wrap">
+    <div class="svc-grid">
+
+      <div class="svc-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="13" y2="17"/></svg></div>
+        <h3>Exams &amp; Physicals</h3>
+        <ul>
+          <li>Annual &amp; complete physicals</li>
+          <li>School &amp; sports physicals</li>
+          <li>Medicare wellness visits</li>
+          <li>Pre-operative exams</li>
+        </ul>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 2v6l-5 9a2 2 0 0 0 1.8 3h12.4a2 2 0 0 0 1.8-3l-5-9V2"/><line x1="8" y1="2" x2="16" y2="2"/><line x1="7" y1="16" x2="17" y2="16"/></svg></div>
+        <h3>Labs &amp; Testing</h3>
+        <ul>
+          <li>In-house lab work</li>
+          <li>EKGs</li>
+          <li>COVID, flu &amp; strep testing</li>
+          <li>Flu shots (in season)</li>
+        </ul>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 2l-9 9a3.5 3.5 0 1 0 5 5l9-9z"/><line x1="12" y1="6" x2="18" y2="12"/></svg></div>
+        <h3>Minor Procedures</h3>
+        <ul>
+          <li>Biopsies &amp; mole/lesion removal</li>
+          <li>Sutures, staples &amp; cyst drainage</li>
+          <li>Wound care &amp; debridement</li>
+          <li>Cortisone &amp; ingrown nail care</li>
+        </ul>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <h3>Health Management</h3>
+        <ul>
+          <li>High blood pressure</li>
+          <li>Diabetes &amp; neuropathy</li>
+          <li>Anxiety, depression &amp; stress</li>
+          <li>Weight management</li>
+        </ul>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></svg></div>
+        <h3>Ongoing &amp; Specialty</h3>
+        <ul>
+          <li>Complete cardiac evaluation</li>
+          <li>Sleep disorder evaluation</li>
+          <li>Addiction prevention &amp; treatment</li>
+          <li>Blood pressure monitoring</li>
+        </ul>
+      </div>
+
+      <div class="svc-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg></div>
+        <h3>Coordinated Care</h3>
+        <ul>
+          <li>Referrals to trusted specialists</li>
+          <li>Medication management</li>
+          <li>Individualized health education</li>
+          <li>Ear cleaning &amp; routine care</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Book + Pay band -->
+<section class="actions-band">
+  <div class="wrap actions-grid">
+    <div class="action-card">
+      <div class="ac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><polyline points="9 16 11 18 15 14"/></svg></div>
+      <h3>Request an appointment online</h3>
+      <p>Skip the phone tag. Tell us what you need and a preferred time, and our front desk will confirm your visit.</p>
+      <button class="btn btn-primary" data-open="book">Book Appointment</button>
+    </div>
+    <div class="action-card">
+      <div class="ac-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+      <h3>Pay your bill securely</h3>
+      <p>View and pay your balance online in a few minutes — no checks, no waiting on hold, no trip to the office.</p>
+      <button class="btn btn-ghost-light" data-open="pay">Make a Payment</button>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="section" id="contact">
+  <div class="wrap center">
+    <span class="section-tag">Visit us</span>
+    <h2 class="section-title">We're easy to find in Kenosha.</h2>
+  </div>
+  <div class="wrap contact-grid" style="margin-top:48px;">
+    <div class="info-card">
+      <div class="info-row">
+        <div class="info-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><div class="lab">Our office</div><div class="val">6127 Green Bay Rd, Ste 600<br>Kenosha, WI 53142</div>
+        <a class="btn btn-ghost" style="margin-top:.9rem; padding:.6rem 1.1rem; font-size:.92rem;" href="https://maps.google.com/?q=6127+Green+Bay+Rd+Ste+600+Kenosha+WI+53142" target="_blank" rel="noopener">Get directions
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a></div>
+      </div>
+      <div class="info-row">
+        <div class="info-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div><div class="lab">Phone</div><div class="val"><a href="tel:+12626583994">(262) 658-3994</a></div></div>
+      </div>
+      <div class="info-row">
+        <div class="info-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></div>
+        <div><div class="lab">Fax</div><div class="val">(262) 658-0300</div></div>
+      </div>
+    </div>
+
+    <div class="hours-card">
+      <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Office Hours</h3>
+      <ul class="hours-list" id="hoursList">
+        <li data-day="1"><span class="day">Monday</span><span class="time">8:00 AM – 5:00 PM</span></li>
+        <li data-day="2"><span class="day">Tuesday</span><span class="time">8:00 AM – 5:00 PM</span></li>
+        <li data-day="3"><span class="day">Wednesday</span><span class="time">9:00 AM – 4:00 PM<span class="note">No provider available</span></span></li>
+        <li data-day="4"><span class="day">Thursday</span><span class="time">8:00 AM – 5:00 PM</span></li>
+        <li data-day="5"><span class="day">Friday</span><span class="time">8:00 AM – 5:00 PM</span></li>
+        <li data-day="6"><span class="day">Saturday</span><span class="time">8:00 AM – 11:00 AM<span class="note">By appointment</span></span></li>
+        <li data-day="0"><span class="day">Sunday</span><span class="time">Closed</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand-name" style="font-family:'Newsreader',serif; font-size:1.4rem; font-weight:600;">Durrani Family Medicine</div>
+        <p>Trusted family medicine for every age in Kenosha, Wisconsin — with care offered in five languages.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About Dr. Durrani</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#languages">Languages</a></li>
+          <li><a href="#contact">Visit Us</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="tel:+12626583994">(262) 658-3994</a></li>
+          <li>Fax: (262) 658-0300</li>
+          <li>6127 Green Bay Rd, Ste 600</li>
+          <li>Kenosha, WI 53142</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Durrani Family Medicine. All rights reserved.</span>
+      <span>Concept site designed &amp; developed by Logos Tech Systems · © 2026 · Unauthorized reproduction prohibited</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Booking Modal -->
+<div class="modal-backdrop" id="modal-book" role="dialog" aria-modal="true" aria-labelledby="book-title">
+  <div class="modal">
+    <div class="modal-head">
+      <button class="modal-close" data-close aria-label="Close">✕</button>
+      <h3 id="book-title">Request an Appointment</h3>
+      <p>Tell us a little about your visit and we'll confirm your time.</p>
+    </div>
+    <div class="modal-body" id="book-body">
+      <span class="demo-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> Demo — would connect to the office scheduling system</span>
+      <div class="field">
+        <label for="bk-name">Full name</label>
+        <input id="bk-name" type="text" placeholder="Jane Doe" autocomplete="name">
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="bk-dob">Date of birth</label><input id="bk-dob" type="date"></div>
+        <div class="field"><label for="bk-phone">Phone</label><input id="bk-phone" type="tel" placeholder="(262) 555-0123" autocomplete="tel"></div>
+      </div>
+      <div class="field">
+        <label for="bk-reason">Reason for visit</label>
+        <select id="bk-reason">
+          <option value="">Select one…</option>
+          <option>New patient visit</option>
+          <option>Annual / complete physical</option>
+          <option>School or sports physical</option>
+          <option>Medicare wellness visit</option>
+          <option>Sick visit</option>
+          <option>Follow-up / medication refill</option>
+          <option>Minor procedure</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="bk-date">Preferred day</label><input id="bk-date" type="date"></div>
+        <div class="field"><label for="bk-time">Preferred time</label>
+          <select id="bk-time"><option value="">Any time</option><option>Morning</option><option>Afternoon</option></select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="bk-patient">Are you a new or existing patient?</label>
+        <select id="bk-patient"><option>New patient</option><option>Existing patient</option></select>
+      </div>
+      <button class="btn btn-pine" id="bk-submit">Request Appointment</button>
+    </div>
+  </div>
+</div>
+
+<!-- Payment Modal -->
+<div class="modal-backdrop" id="modal-pay" role="dialog" aria-modal="true" aria-labelledby="pay-title">
+  <div class="modal">
+    <div class="modal-head">
+      <button class="modal-close" data-close aria-label="Close">✕</button>
+      <h3 id="pay-title">Make a Payment</h3>
+      <p>Pay your balance securely in just a moment.</p>
+    </div>
+    <div class="modal-body" id="pay-body">
+      <span class="demo-pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> Demo — would connect to a secure card processor (Stripe / Square)</span>
+      <div class="card-illus">
+        <div class="ci-top"><div class="ci-chip"></div><span style="font-weight:700; letter-spacing:.05em;">DEMO CARD</span></div>
+        <div class="ci-num">•••• •••• •••• 4242</div>
+      </div>
+      <div class="field">
+        <label for="pay-name">Name on account</label>
+        <input id="pay-name" type="text" placeholder="Jane Doe">
+      </div>
+      <div class="field">
+        <label for="pay-amt">Amount</label>
+        <input id="pay-amt" type="text" inputmode="decimal" placeholder="$0.00">
+      </div>
+      <div class="field-row">
+        <div class="field"><label for="pay-card">Card number</label><input id="pay-card" type="text" value="4242 4242 4242 4242" disabled></div>
+        <div class="field"><label for="pay-exp">Exp.</label><input id="pay-exp" type="text" value="12 / 28" disabled></div>
+      </div>
+      <button class="btn btn-pine" id="pay-submit">Pay Securely</button>
+      <div class="lock-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Your payment information is encrypted and secure.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Cycling multilingual greeting
+  var greetings = ["Welcome.","Bienvenido.","خوش آمدید","ښه راغلاست","Welcome."];
+  var gi = 0, gEl = document.getElementById('greet');
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce && gEl){
+    setInterval(function(){
+      gEl.style.opacity = '0';
+      setTimeout(function(){
+        gi = (gi+1) % greetings.length;
+        gEl.textContent = greetings[gi];
+        gEl.style.opacity = '1';
+      }, 480);
+    }, 2600);
+  }
+
+  // Today's hours / status
+  var dayMap = {
+    0:{open:false},
+    1:{open:true, txt:"Open today · 8 AM – 5 PM"},
+    2:{open:true, txt:"Open today · 8 AM – 5 PM"},
+    3:{open:true, txt:"Open today · 9 AM – 4 PM"},
+    4:{open:true, txt:"Open today · 8 AM – 5 PM"},
+    5:{open:true, txt:"Open today · 8 AM – 5 PM"},
+    6:{open:true, txt:"Open today · 8 – 11 AM (appt.)"}
+  };
+  var today = new Date().getDay();
+  var info = dayMap[today];
+  var badge = document.querySelector('#statusBadge .tb-item');
+  var stext = document.getElementById('statusText');
+  if(info.open){ badge.className = 'tb-item status-open'; stext.textContent = info.txt; }
+  else { badge.className = 'tb-item status-closed'; stext.textContent = 'Closed today — opens Mon 8 AM'; }
+  var todayRow = document.querySelector('#hoursList li[data-day="'+today+'"]');
+  if(todayRow) todayRow.classList.add('today');
+
+  // Mobile nav
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('show');
+    toggle.setAttribute('aria-expanded', open);
+  });
+  links.addEventListener('click', function(e){ if(e.target.tagName==='A'){ links.classList.remove('show'); toggle.setAttribute('aria-expanded','false'); }});
+
+  // Modals
+  var lastFocus = null;
+  function openModal(id){
+    var m = document.getElementById('modal-'+id);
+    if(!m) return;
+    lastFocus = document.activeElement;
+    m.classList.add('open');
+    document.body.style.overflow='hidden';
+    var f = m.querySelector('input,select,button');
+    if(f) setTimeout(function(){ f.focus(); }, 60);
+  }
+  function closeModal(m){
+    m.classList.remove('open');
+    document.body.style.overflow='';
+    if(lastFocus) lastFocus.focus();
+  }
+  document.querySelectorAll('[data-open]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(b.getAttribute('data-open')); });
+  });
+  document.querySelectorAll('.modal-backdrop').forEach(function(bd){
+    bd.addEventListener('click', function(e){ if(e.target===bd) closeModal(bd); });
+    bd.querySelectorAll('[data-close]').forEach(function(c){ c.addEventListener('click', function(){ closeModal(bd); }); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key==='Escape'){ var op=document.querySelector('.modal-backdrop.open'); if(op) closeModal(op); }
+  });
+
+  // Demo form submissions
+  function confirmHTML(title, lines){
+    var p = lines.map(function(l){ return '<p>'+l+'</p>'; }).join('');
+    return '<div class="confirm"><div class="cm-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>'
+      + '<h4>'+title+'</h4>'+p+'</div>';
+  }
+  document.getElementById('bk-submit').addEventListener('click', function(){
+    var name = (document.getElementById('bk-name').value || 'there').split(' ')[0];
+    document.getElementById('book-body').innerHTML = confirmHTML(
+      'Request received',
+      ['Thank you, '+name+'. This is where the office would receive your request and call to confirm your appointment time.',
+       'In a live version, this connects directly to the practice\'s scheduling system.']
+    );
+  });
+  document.getElementById('pay-submit').addEventListener('click', function(){
+    var amt = document.getElementById('pay-amt').value || 'your balance';
+    document.getElementById('pay-body').innerHTML = confirmHTML(
+      'Payment successful',
+      ['A receipt for '+amt+' would be emailed automatically and posted to the patient\'s account.',
+       'In a live version, this runs through a secure, PCI-compliant card processor.']
+    );
+  });
+})();
+</script>
+</body>
+</html>
